@@ -1,0 +1,3062 @@
+{
+  "schema_version": 1,
+  "source_kind": "synthetic",
+  "as_of": "2026-12-18T15:10:05Z",
+  "watchlist": [
+    {
+      "symbol": "DEMO_A",
+      "series": "DEMO_STD_USD_100_PM",
+      "spot": 101.25,
+      "trade_date": "2026-12-18",
+      "spot_at": "2026-12-18T15:10:02Z",
+      "spot_state": "synthetic",
+      "events": [
+        {
+          "date": "2027-01-26",
+          "name": "Invented event"
+        }
+      ],
+      "options": [
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        }
+      ],
+      "rank_index": {
+        "current": {
+          "date": "2026-12-18",
+          "iv": 0.2,
+          "basis": "DEMO fixed-tenor benchmark/method v1"
+        },
+        "history": [
+          {
+            "date": "2026-12-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-16",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-15",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-14",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-09",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-08",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-07",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-02",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-01",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-30",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-24",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-23",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-16",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-09",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-02",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-27",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-26",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-20",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-19",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-13",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-12",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-06",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-05",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-31",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-24",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-31",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-27",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-20",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-13",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-06",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-26",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-19",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-12",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-05",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-29",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-22",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-15",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-08",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-01",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-30",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-29",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-24",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-23",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-22",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-17",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-16",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-15",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-10",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-09",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-08",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-03",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-02",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-01",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-31",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-27",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-26",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-20",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-19",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-13",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-12",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-06",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-05",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-27",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-26",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-25",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-24",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-23",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-20",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-19",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-18",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-17",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-16",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-13",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-12",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-11",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-10",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-09",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-06",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-05",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-04",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-03",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-02",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-30",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-29",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-28",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-27",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-26",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-23",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-22",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-21",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-20",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-19",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-16",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-15",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-14",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-13",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-12",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-09",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-08",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-07",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-06",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-05",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-02",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-01",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2025-12-31",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          }
+        ]
+      },
+      "event_coverage": {
+        "start": "2027-01-01",
+        "through": "2027-03-01",
+        "source": "synthetic fixture only"
+      }
+    },
+    {
+      "symbol": "DEMO_B",
+      "series": "DEMO_STD_USD_100_PM",
+      "spot": 101.25,
+      "trade_date": "2026-12-18",
+      "spot_at": "2026-12-18T15:10:02Z",
+      "spot_state": "synthetic",
+      "events": [],
+      "options": [
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        }
+      ],
+      "rank_index": {
+        "current": {
+          "date": "2026-12-18",
+          "iv": 0.2,
+          "basis": "DEMO fixed-tenor benchmark/method v1"
+        },
+        "history": [
+          {
+            "date": "2026-12-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-16",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-15",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-14",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-09",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-08",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-07",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-02",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-12-01",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-30",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-24",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-23",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-16",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-09",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-11-02",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-27",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-26",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-20",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-19",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-13",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-12",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-06",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-05",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-10-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-09-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-31",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-24",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-17",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-10",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-08-03",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-31",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-28",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-27",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-21",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-20",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-14",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-13",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-07",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-06",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-07-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-29",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-26",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-22",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-19",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-15",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-12",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-08",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-05",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-06-01",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-29",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-26",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-25",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-22",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-19",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-18",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-15",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-12",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-11",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-08",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-05",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-04",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-05-01",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-30",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-29",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-28",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-27",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-24",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-23",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-22",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-21",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-20",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-17",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-16",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-15",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-14",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-13",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-10",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-09",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-08",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-07",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-06",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-03",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-02",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-04-01",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-31",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-30",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-27",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-26",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-25",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-24",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-23",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-20",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-19",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-18",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-17",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-16",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-13",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-12",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-11",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-10",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-09",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-06",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-05",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-04",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-03",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-03-02",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-27",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-26",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-25",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-24",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-23",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-20",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-19",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-18",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-17",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-16",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-13",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-12",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-11",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-10",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-09",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-06",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-05",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-04",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-03",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-02-02",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-30",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-29",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-28",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-27",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-26",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-23",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-22",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-21",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-20",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-19",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-16",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-15",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-14",
+            "iv": 0.25,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-13",
+            "iv": 0.15,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-12",
+            "iv": 0.16,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-09",
+            "iv": 0.17,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-08",
+            "iv": 0.18,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-07",
+            "iv": 0.19,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-06",
+            "iv": 0.2,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-05",
+            "iv": 0.21,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-02",
+            "iv": 0.22,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2026-01-01",
+            "iv": 0.23,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          },
+          {
+            "date": "2025-12-31",
+            "iv": 0.24,
+            "basis": "DEMO fixed-tenor benchmark/method v1"
+          }
+        ]
+      },
+      "event_coverage": {
+        "start": "2027-01-01",
+        "through": "2027-03-01",
+        "source": "synthetic fixture only"
+      }
+    },
+    {
+      "symbol": "DEMO_C",
+      "series": "DEMO_STD_USD_100_PM",
+      "spot": 101.25,
+      "trade_date": "2026-12-18",
+      "spot_at": "2026-12-18T15:10:02Z",
+      "spot_state": "synthetic",
+      "events": [],
+      "options": [
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "95",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "100",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T14:00:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "105",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "95",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "100",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_STD_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "105",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.2,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        }
+      ],
+      "rank_index": null
+    }
+  ]
+}
