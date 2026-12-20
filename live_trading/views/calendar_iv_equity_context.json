@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "checked_on": "2026-12-20",
+  "tickers": {
+    "AAPL": {
+      "earnings": [{"date": "2027-01-28", "title": "Apple fiscal Q1 2027 earnings", "status": "estimate", "session": "after close", "source": "Wall Street Horizon", "url": "https://www.wallstreethorizon.com/apple-earnings-calendar"}],
+      "news": [{"date": "2026-12-15", "title": "Apple starts final assembly of Mac mini in Houston", "source": "Apple Newsroom", "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"}]
+    },
+    "MSFT": {
+      "earnings": [{"date": "2027-01-27", "title": "Microsoft fiscal Q2 2027 earnings", "status": "estimate", "session": "after close", "source": "Wall Street Horizon", "url": "https://www.wallstreethorizon.com/microsoft-earnings-calendar"}],
+      "news": [
+        {"date": "2026-12-08", "title": "Microsoft holds its annual shareholder meeting", "source": "Microsoft Investor Relations", "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/2026-annual-shareholder-meeting"},
+        {"date": "2026-12-02", "title": "Microsoft declares quarterly dividend with Feb 18 ex-dividend date", "source": "Microsoft Source", "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"}
+      ]
+    }
+  }
+}

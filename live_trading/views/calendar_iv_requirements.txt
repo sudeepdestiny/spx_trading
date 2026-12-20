@@ -1,0 +1,2 @@
+streamlit>=1.65,<2
+ib_async==2.1.0

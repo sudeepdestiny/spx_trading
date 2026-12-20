@@ -154,11 +154,14 @@ def scan(source: SnapshotSource, settings: Settings) -> list[dict[str, Any]]:
     if doc.get('schema_version') != 1 or doc.get('source_kind') not in ('synthetic', 'recorded'):
         raise ValueError('Expected schema_version=1 and source_kind=synthetic or recorded.')
     synthetic = doc['source_kind'] == 'synthetic'
-    as_of = stamp(doc['as_of'])
+    batch_as_of = stamp(doc['as_of'])
     rows = []
     seen = set()
     for entry in doc['watchlist']:
         symbol, series = entry['symbol'], entry['series']
+        as_of = stamp(entry['captured_at']) if 'captured_at' in entry else batch_as_of
+        if as_of > batch_as_of:
+            raise ValueError('Per-symbol capture time cannot follow the end of the batch.')
         if not symbol or not series or (symbol, series) in seen:
             raise ValueError('Watchlist requires unique, nonempty symbol/series pairs.')
         seen.add((symbol, series))

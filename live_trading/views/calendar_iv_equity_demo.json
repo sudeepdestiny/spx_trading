@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "source_kind": "synthetic",
+  "as_of": "2026-12-18T15:10:05Z",
+  "watchlist": [
+    {
+      "symbol": "AAPL",
+      "series": "DEMO_USD_100_PM",
+      "spot": 251.25,
+      "trade_date": "2026-12-18",
+      "spot_at": "2026-12-18T15:10:02Z",
+      "spot_state": "synthetic",
+      "events": [],
+      "options": [
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "245",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "250",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "255",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "245",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "250",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "255",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "245",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "250",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "255",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.25,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "245",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "250",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "255",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.21,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        }
+      ],
+      "rank_index": null
+    },
+    {
+      "symbol": "MSFT",
+      "series": "DEMO_USD_100_PM",
+      "spot": 501.25,
+      "trade_date": "2026-12-18",
+      "spot_at": "2026-12-18T15:10:02Z",
+      "spot_state": "synthetic",
+      "events": [],
+      "options": [
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "495",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "500",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "505",
+          "right": "C",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "495",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "500",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "505",
+          "right": "C",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "495",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "500",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-01-08",
+          "strike": "505",
+          "right": "P",
+          "bid": 2.5,
+          "ask": 2.7,
+          "iv": 0.19,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "495",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "500",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        },
+        {
+          "series": "DEMO_USD_100_PM",
+          "expiry": "2027-02-05",
+          "strike": "505",
+          "right": "P",
+          "bid": 3.9,
+          "ask": 4.1,
+          "iv": 0.23,
+          "iv_basis": "DEMO model",
+          "state": "synthetic",
+          "quote_at": "2026-12-18T15:10:00Z",
+          "iv_at": "2026-12-18T15:10:01Z"
+        }
+      ],
+      "rank_index": null
+    }
+  ],
+  "ticker_context": {
+    "version": 1,
+    "checked_on": "2026-12-20",
+    "tickers": {
+      "AAPL": {
+        "earnings": [
+          {
+            "date": "2027-01-28",
+            "title": "Apple fiscal Q1 2027 earnings",
+            "status": "estimate",
+            "session": "after close",
+            "source": "Wall Street Horizon",
+            "url": "https://www.wallstreethorizon.com/apple-earnings-calendar"
+          }
+        ],
+        "news": [
+          {
+            "date": "2026-12-15",
+            "title": "Apple starts final assembly of Mac mini in Houston",
+            "source": "Apple Newsroom",
+            "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+          }
+        ]
+      },
+      "MSFT": {
+        "earnings": [
+          {
+            "date": "2027-01-27",
+            "title": "Microsoft fiscal Q2 2027 earnings",
+            "status": "estimate",
+            "session": "after close",
+            "source": "Wall Street Horizon",
+            "url": "https://www.wallstreethorizon.com/microsoft-earnings-calendar"
+          }
+        ],
+        "news": [
+          {
+            "date": "2026-12-08",
+            "title": "Microsoft holds its annual shareholder meeting",
+            "source": "Microsoft Investor Relations",
+            "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/2026-annual-shareholder-meeting"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "Microsoft declares quarterly dividend with Feb 18 ex-dividend date",
+            "source": "Microsoft Source",
+            "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+          }
+        ]
+      }
+    }
+  }
+}

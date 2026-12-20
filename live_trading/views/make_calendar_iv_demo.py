@@ -1,6 +1,8 @@
 """Print a wholly invented scanner snapshot. No live quotes, tickers or events."""
 from datetime import date, timedelta
 import json
+from pathlib import Path
+import sys
 
 
 def demo():
@@ -38,5 +40,19 @@ def demo():
     return dict(schema_version=1, source_kind='synthetic', as_of='2026-12-18T15:10:05Z', watchlist=out)
 
 
+def equity_demo():
+    """Real ticker labels and curated context; all quote data is invented."""
+    doc = demo()
+    doc['watchlist'] = doc['watchlist'][:2]
+    for entry, symbol, spot, strike_offset in zip(doc['watchlist'], ('AAPL', 'MSFT'), (251.25, 501.25), (150, 400)):
+        entry.update(symbol=symbol, spot=spot, series='DEMO_USD_100_PM', events=[], rank_index=None)
+        entry.pop('event_coverage', None)
+        for option in entry['options']:
+            option.update(series=entry['series'], strike=str(int(option['strike']) + strike_offset))
+    context_path = Path(__file__).with_name('calendar_iv_equity_context.json')
+    doc['ticker_context'] = json.loads(context_path.read_text(encoding='utf-8'))
+    return doc
+
+
 if __name__ == '__main__':
-    print(json.dumps(demo(), indent=2))
+    print(json.dumps(equity_demo() if '--equities' in sys.argv[1:] else demo(), indent=2))
